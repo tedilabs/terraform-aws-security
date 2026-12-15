@@ -10,10 +10,10 @@ locals {
 ###################################################
 
 module "role" {
-  count = var.import_trail_events_iam_role.enabled ? 1 : 0
-
   source  = "tedilabs/account/aws//modules/iam-role"
   version = "~> 0.35.0"
+
+  count = var.import_trail_events_iam_role.enabled ? 1 : 0
 
   name = coalesce(
     var.import_trail_events_iam_role.name,
