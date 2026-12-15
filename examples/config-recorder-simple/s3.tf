@@ -57,8 +57,8 @@ locals {
 }
 
 module "bucket" {
-  source  = "tedilabs/data/aws//modules/s3-bucket"
-  version = "~> 0.8.0"
+  source  = "tedilabs/s3/aws//modules/bucket"
+  version = "~> 0.5.1"
 
   name          = local.bucket_name
   force_destroy = true
