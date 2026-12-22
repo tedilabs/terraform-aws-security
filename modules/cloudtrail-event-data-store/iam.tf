@@ -11,7 +11,7 @@ locals {
 
 module "role" {
   source  = "tedilabs/account/aws//modules/iam-role"
-  version = "~> 0.35.0"
+  version = "~> 0.37.0"
 
   count = var.import_trail_events_iam_role.enabled ? 1 : 0
 

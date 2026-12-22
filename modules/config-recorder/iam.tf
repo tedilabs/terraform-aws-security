@@ -11,7 +11,7 @@ locals {
 
 module "role__recorder" {
   source  = "tedilabs/account/aws//modules/iam-role"
-  version = "~> 0.35.0"
+  version = "~> 0.37.0"
 
   count = var.default_service_role.enabled ? 1 : 0
 
@@ -60,7 +60,7 @@ module "role__recorder" {
 
 module "role__aggregator" {
   source  = "tedilabs/account/aws//modules/iam-role"
-  version = "~> 0.35.0"
+  version = "~> 0.37.0"
 
   count = var.organization_aggregation.enabled && var.default_organization_aggregator_role.enabled ? 1 : 0
 
